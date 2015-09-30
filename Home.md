@@ -1,1 +1,1 @@
-Welcome to the idea-spellchecker wiki!
+Integration of Jazzy into IntelliJ IDEA
